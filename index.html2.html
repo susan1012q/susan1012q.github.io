@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susan的个人主页 - 成长篇</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #e8f4f8 0%, #f0f8fb 100%);
+            color: #2d3748;
+            min-height: 100vh;
+            padding: 2rem;
+            transition: all 0.5s ease;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #e8f4f8;
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            color: #4299e1;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+        
+        header .subtitle {
+            font-size: 1.2rem;
+            color: #718096;
+            font-weight: 300;
+        }
+        
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        @media (max-width: 600px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .profile-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+        
+        .profile-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(66, 153, 225, 0.1);
+        }
+        
+        .profile-card h2 {
+            color: #2b6cb0;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .profile-card h2 i {
+            font-size: 1.2rem;
+        }
+        
+        .profile-card p {
+            line-height: 1.7;
+            color: #4a5568;
+            font-size: 1rem;
+        }
+        
+        .libra-section {
+            background: linear-gradient(135deg, #f5fafe 0%, #eaf6fa 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+        
+        .libra-section h2 {
+            color: #9f7aea;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+        
+        .libra-section p {
+            color: #4a5568;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        .switch-btn {
+            display: block;
+            width: 200px;
+            margin: 2rem auto;
+            padding: 1rem 2rem;
+            background: #4299e1;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        .switch-btn:hover {
+            background: #3182ce;
+            transform: translateY(-2px);
+        }
+        
+        .gallery-preview {
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+            padding: 1rem 0;
+            margin: 1rem 0;
+        }
+        
+        .gallery-item {
+            width: 120px;
+            height: 120px;
+            background: #e8f4f8;
+            border-radius: 8px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #718096;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: #718096;
+            font-size: 0.9rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e8f4f8;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Susan <i class="fas fa-camera-retro"></i></h1>
+            <p class="subtitle">天秤座的我，平衡生活与热爱</p>
+        </header>
+        
+        <div class="profile-grid">
+            <div class="profile-card">
+                <h2><i class="fas fa-graduation-cap"></i> 教育背景</h2>
+                <p>就读于娃哈哈双语学校，接受国际化的教育体系，培养了跨文化沟通能力和独立思考的习惯。</p>
+            </div>
+            
+            <div class="profile-card">
+                <h2><i class="fas fa-plane"></i> 留学经历</h2>
+                <p>墨尔本的留学时光塑造了我的世界观，体验了不同的教育方式和生活节奏，也爱上了那里的艺术氛围。</p>
+            </div>
+            
+            <div class="profile-card">
+                <h2><i class="fas fa-images"></i> 摄影热爱</h2>
+                <p>喜欢用镜头捕捉生活中的美好瞬间，擅长人像摄影和静物摄影，尤其喜欢记录烘焙的过程和圣诞的温馨氛围。</p>
+            </div>
+            
+            <div class="profile-card">
+                <h2><i class="fas fa-heart"></i> 圣诞情结</h2>
+                <p>圣诞节是我最喜欢的节日，无论是墨尔本的夏日圣诞还是传统的冬日圣诞，都能感受到温暖和喜悦。</p>
+            </div>
+        </div>
+        
+        <div class="libra-section">
+            <h2><i class="fas fa-balance-scale"></i> 天秤座的特质</h2>
+            <p>作为天秤座，我追求平衡与和谐，在摄影的构图和烘焙的配比中都能体现这一点。喜欢美的事物，注重细节，也善于倾听和理解他人，这或许也是我热爱烘焙和摄影的原因——都需要耐心、审美和恰到好处的平衡。</p>
+        </div>
+        
+        <div class="gallery-preview">
+            <div class="gallery-item"><i class="fas fa-cookie-bite fa-2x"></i></div>
+            <div class="gallery-item"><i class="fas fa-camera fa-2x"></i></div>
+            <div class="gallery-item"><i class="fas fa-tree fa-2x"></i></div>
+            <div class="gallery-item"><i class="fas fa-coffee fa-2x"></i></div>
+            <div class="gallery-item"><i class="fas fa-map-marker-alt fa-2x"></i></div>
+        </div>
+        
+        <button class="switch-btn" onclick="window.location.href='susan-page1.html'">
+            <i class="fas fa-sync-alt"></i> 查看生活篇
+        </button>
+        
+        <footer>
+            <p>Susan's Personal Page © 2025 | 平衡之美，热爱生活</p>
+        </footer>
+    </div>
+</body>
+</html>

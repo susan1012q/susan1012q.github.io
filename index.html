@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susan的个人主页 - 生活篇</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #fff5e6 0%, #ffe0b2 100%);
+            color: #4d2c18;
+            min-height: 100vh;
+            padding: 2rem;
+            transition: all 0.5s ease;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            color: #d84315;
+            margin-bottom: 0.5rem;
+        }
+        
+        header .subtitle {
+            font-size: 1.2rem;
+            color: #8d6e63;
+        }
+        
+        .profile-section {
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            background: #fff8e1;
+            border-radius: 10px;
+            border-left: 4px solid #ff9800;
+        }
+        
+        .profile-section h2 {
+            color: #e65100;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .profile-section p {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        .hobby-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .icon-card {
+            text-align: center;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            width: 120px;
+            transition: transform 0.3s ease;
+        }
+        
+        .icon-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .icon-card i {
+            font-size: 2rem;
+            color: #f57c00;
+            margin-bottom: 0.5rem;
+        }
+        
+        .switch-btn {
+            display: block;
+            width: 200px;
+            margin: 2rem auto;
+            padding: 1rem;
+            background: #d84315;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .switch-btn:hover {
+            background: #bf360c;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: #8d6e63;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 1.5rem;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .hobby-icons {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hi, 我是Susan 🎄</h1>
+            <p class="subtitle">用温度和光影记录生活</p>
+        </header>
+        
+        <section class="profile-section">
+            <h2><i class="fas fa-school"></i> 关于我</h2>
+            <p>我毕业于娃哈哈双语学校，这段学习经历让我养成了开放包容的视野和认真细致的做事态度。</p>
+        </section>
+        
+        <section class="profile-section">
+            <h2><i class="fas fa-utensils"></i> 烘焙时光</h2>
+            <p>烘焙是我最爱的放松方式，从揉面到出炉，整个过程充满了治愈感。喜欢制作圣诞曲奇、芝士蛋糕和各式面包，享受把甜蜜分享给身边人的快乐。</p>
+        </section>
+        
+        <section class="profile-section">
+            <h2><i class="fas fa-globe-asia"></i> 墨尔本记忆</h2>
+            <p>曾在墨尔本留学的日子，让我爱上了南半球的阳光和多元文化。那里的圣诞没有雪，却有海边的微风和夏日的热情，也让我对圣诞节有了不一样的理解。</p>
+        </section>
+        
+        <div class="hobby-icons">
+            <div class="icon-card">
+                <i class="fas fa-camera"></i>
+                <p>摄影</p>
+            </div>
+            <div class="icon-card">
+                <i class="fas fa-birthday-cake"></i>
+                <p>烘焙</p>
+            </div>
+            <div class="icon-card">
+                <i class="fas fa-star"></i>
+                <p>天秤座</p>
+            </div>
+            <div class="icon-card">
+                <i class="fas fa-snowflake"></i>
+                <p>圣诞节</p>
+            </div>
+        </div>
+        
+        <button class="switch-btn" onclick="window.location.href='susan-page2.html'">
+            <i class="fas fa-exchange-alt"></i> 查看另一面的我
+        </button>
+        
+        <footer>
+            <p>Susan's Personal Page © 2025 | 生活因热爱而美好</p>
+        </footer>
+    </div>
+</body>
+</html>
